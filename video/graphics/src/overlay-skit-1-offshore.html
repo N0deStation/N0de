@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: 'Outfit', 'Segoe UI', sans-serif; color: #f1f5f9; background: transparent; }
+.solid { background:
+    radial-gradient(900px 600px at 15% 20%, rgba(34,211,238,.16), transparent 70%),
+    radial-gradient(1000px 700px at 90% 90%, rgba(59,130,246,.20), transparent 70%),
+    #060a14; }
+.solid::before { content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(148,163,184,.06) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(148,163,184,.06) 1px, transparent 1px);
+    background-size: 64px 64px; }
+.frame { position: relative; width: 1920px; height: 1080px; }
+.grad { background: linear-gradient(90deg, #22d3ee, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.muted { color: #94a3b8; }
+.eyebrow { font-size: 26px; letter-spacing: .32em; text-transform: uppercase; font-weight: 600; color: #67e8f9; }
+.panel { background: rgba(6,10,20,.82); border: 1px solid rgba(103,232,249,.28); border-radius: 28px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.45); backdrop-filter: blur(6px); }
+.bar-accent { width: 120px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #22d3ee, #3b82f6); }
+
+    .cap { position: absolute; left: 50%; transform: translateX(-50%); bottom: 110px; padding: 26px 56px;
+           text-align: center; white-space: nowrap; border-radius: 22px; background: rgba(0,0,0,.72); }
+    .cap div { font-size: 54px; font-weight: 500; line-height: 1.3; }
+    .cap div + div { font-size: 44px; font-weight: 300; color: #cbd5e1; }
+    </style></head>
+<body><div class="frame"><div class="cap"><div>Aircraft carrier, 400 miles offshore</div></div></div></body></html>

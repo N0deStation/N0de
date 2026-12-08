@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: 'Outfit', 'Segoe UI', sans-serif; color: #f1f5f9; background: transparent; }
+.solid { background:
+    radial-gradient(900px 600px at 15% 20%, rgba(34,211,238,.16), transparent 70%),
+    radial-gradient(1000px 700px at 90% 90%, rgba(59,130,246,.20), transparent 70%),
+    #060a14; }
+.solid::before { content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(148,163,184,.06) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(148,163,184,.06) 1px, transparent 1px);
+    background-size: 64px 64px; }
+.frame { position: relative; width: 1920px; height: 1080px; }
+.grad { background: linear-gradient(90deg, #22d3ee, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.muted { color: #94a3b8; }
+.eyebrow { font-size: 26px; letter-spacing: .32em; text-transform: uppercase; font-weight: 600; color: #67e8f9; }
+.panel { background: rgba(6,10,20,.82); border: 1px solid rgba(103,232,249,.28); border-radius: 28px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.45); backdrop-filter: blur(6px); }
+.bar-accent { width: 120px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #22d3ee, #3b82f6); }
+
+    .box { position: absolute; right: 70px; top: 70px; width: 980px; padding: 44px 52px 46px; }
+    h2 { font-size: 46px; font-weight: 700; margin: 8px 0 24px; }
+    .r { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-top: 1px solid rgba(148,163,184,.16); gap: 30px; }
+    .r b { font-size: 32px; font-weight: 600; display: block; }
+    .r span { font-size: 22px; color: #94a3b8; }
+    .amt { font-size: 36px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .sub b, .sub .amt { font-size: 36px; font-weight: 700; }
+    .sub { border-top: 2px solid rgba(103,232,249,.5); }
+    .tot .amt { font-size: 54px; font-weight: 800; }
+    .tot b { font-size: 38px; }
+    .cmp { margin-top: 22px; padding: 22px 28px; border-radius: 18px; background: rgba(251,191,36,.08); border: 1px solid rgba(251,191,36,.4);
+           display: flex; justify-content: space-between; align-items: center; }
+    .cmp b { font-size: 28px; font-weight: 600; }
+    .cmp span { font-size: 20px; color: #94a3b8; display: block; }
+    .cmp .amt { color: #fbbf24; }
+    </style></head>
+<body><div class="frame"><div class="box panel"><div class="eyebrow">Cost</div><h2>Prototype bill of materials</h2>
+    <div class="r"><div><b>Power and safety</b><span>24 V supply, breaker, fuses, wiring, enclosure</span></div><div class="amt">$487.89</div></div><div class="r"><div><b>Control and sensing</b><span>Raspberry Pi 4, STM32, camera, current and pressure sensors</span></div><div class="amt">$213.77</div></div><div class="r"><div><b>Robotic arm</b><span>Servos, cables, Bluetooth, Arduino, school filament</span></div><div class="amt">$78.06</div></div>
+    <div class="r sub"><div><b>Station subtotal</b></div><div class="amt grad">$779.72</div></div>
+    <div class="r"><div><b>Two DJI Tello test drones</b><span>With batteries and charger</span></div><div class="amt">$223.70</div></div>
+    <div class="r tot"><div><b>Total with tax</b><span>$1,003.42 before tax</span></div><div class="amt grad">$1,069.90</div></div>
+    <div class="cmp"><div><b>DJI Dock 4 with drone, for comparison</b><span>Sold only as a package (KrASIA, Oct. 2026)</span></div><div class="amt">~$25,100</div></div>
+    </div></div></body></html>

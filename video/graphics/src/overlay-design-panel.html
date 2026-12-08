@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: 'Outfit', 'Segoe UI', sans-serif; color: #f1f5f9; background: transparent; }
+.solid { background:
+    radial-gradient(900px 600px at 15% 20%, rgba(34,211,238,.16), transparent 70%),
+    radial-gradient(1000px 700px at 90% 90%, rgba(59,130,246,.20), transparent 70%),
+    #060a14; }
+.solid::before { content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(148,163,184,.06) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(148,163,184,.06) 1px, transparent 1px);
+    background-size: 64px 64px; }
+.frame { position: relative; width: 1920px; height: 1080px; }
+.grad { background: linear-gradient(90deg, #22d3ee, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.muted { color: #94a3b8; }
+.eyebrow { font-size: 26px; letter-spacing: .32em; text-transform: uppercase; font-weight: 600; color: #67e8f9; }
+.panel { background: rgba(6,10,20,.82); border: 1px solid rgba(103,232,249,.28); border-radius: 28px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.45); backdrop-filter: blur(6px); }
+.bar-accent { width: 120px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #22d3ee, #3b82f6); }
+
+    .side { position: absolute; right: 60px; top: 50px; bottom: 50px; width: 700px; padding: 36px 44px 30px; display: flex; flex-direction: column; }
+    h2 { font-size: 42px; font-weight: 700; margin: 4px 0 14px; }
+    .row { display: flex; gap: 20px; padding: 8px 0; border-top: 1px solid rgba(148,163,184,.16); }
+    .dot { width: 14px; height: 14px; border-radius: 50%; margin-top: 12px; flex: none; background: linear-gradient(135deg, #22d3ee, #3b82f6); }
+    .row b { display: block; font-size: 28px; font-weight: 600; line-height: 1.2; }
+    .row span { font-size: 21px; color: #94a3b8; }
+    .targets { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .t { text-align: center; padding: 16px 6px; border-radius: 18px; background: rgba(34,211,238,.08); border: 1px solid rgba(103,232,249,.3); }
+    .t b { display: block; font-size: 40px; font-weight: 700; }
+    .t span { font-size: 20px; color: #94a3b8; }
+    .note { margin-top: 10px; font-size: 19px; color: #64748b; text-align: center; }
+    </style></head>
+<body><div class="frame"><div class="side panel"><div class="eyebrow">Detailed Design</div><h2>Inside the station</h2>
+    <div class="row"><div class="dot"></div><div><b>Landing pad</b><span>At least 180 x 180 mm</span></div></div><div class="row"><div class="dot"></div><div><b>Raspberry Pi 4 + camera</b><span>Tracks where the drone lands</span></div></div><div class="row"><div class="dot"></div><div><b>STM32 board</b><span>Real time motor control and sensors</span></div></div><div class="row"><div class="dot"></div><div><b>Servo robotic arm</b><span>Open source design, swaps the battery</span></div></div><div class="row"><div class="dot"></div><div><b>Pressure sensor</b><span>Confirms the arm is holding the pack</span></div></div><div class="row"><div class="dot"></div><div><b>24 V supply</b><span>Every part on its own fuse</span></div></div><div class="row"><div class="dot"></div><div><b>NEMA 4X steel enclosure</b><span>Sealed against water and dust</span></div></div><div class="row"><div class="dot"></div><div><b>Breaker + current sensor</b><span>Cuts power on any fault</span></div></div><div class="targets"><div class="t"><b class="grad">&lt; 3 min</b><span>turnaround</span></div><div class="t"><b class="grad">95%</b><span>seating, 20+ swaps</span></div><div class="t"><b class="grad">1 s</b><span>emergency stop</span></div></div><div class="note">Targets to measure on the prototype</div></div></div></body></html>

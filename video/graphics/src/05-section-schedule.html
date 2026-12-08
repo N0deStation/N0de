@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: 'Outfit', 'Segoe UI', sans-serif; color: #f1f5f9; background: transparent; }
+.solid { background:
+    radial-gradient(900px 600px at 15% 20%, rgba(34,211,238,.16), transparent 70%),
+    radial-gradient(1000px 700px at 90% 90%, rgba(59,130,246,.20), transparent 70%),
+    #060a14; }
+.solid::before { content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(148,163,184,.06) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(148,163,184,.06) 1px, transparent 1px);
+    background-size: 64px 64px; }
+.frame { position: relative; width: 1920px; height: 1080px; }
+.grad { background: linear-gradient(90deg, #22d3ee, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.muted { color: #94a3b8; }
+.eyebrow { font-size: 26px; letter-spacing: .32em; text-transform: uppercase; font-weight: 600; color: #67e8f9; }
+.panel { background: rgba(6,10,20,.82); border: 1px solid rgba(103,232,249,.28); border-radius: 28px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.45); backdrop-filter: blur(6px); }
+.bar-accent { width: 120px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #22d3ee, #3b82f6); }
+
+    .wrap { position: absolute; left: 200px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; }
+    .num { font-size: 220px; font-weight: 800; line-height: .9; }
+    h1 { font-size: 150px; font-weight: 700; line-height: 1.05; margin: 20px 0 34px; }
+    .sub { font-size: 46px; font-weight: 300; margin-top: 34px; }
+    .corner { position: absolute; right: 120px; bottom: 90px; display: flex; align-items: center; gap: 18px; font-size: 34px; font-weight: 600; }
+    .corner .logo { width: 56px; height: 56px; }
+    </style></head>
+<body><div class="frame solid"><div class="wrap"><div class="num grad">03</div><h1>Schedule</h1>
+    <div class="bar-accent"></div><div class="sub muted">September 2026 to May 2027</div></div>
+    <div class="corner muted"><svg viewBox="0 0 64 64" class="logo" aria-hidden="true">
+<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+<path d="M32 3 57 17.5v29L32 61 7 46.5v-29z" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linejoin="round"/>
+<rect x="22" y="26" width="18" height="12" rx="2" fill="none" stroke="url(#lg)" stroke-width="3"/>
+<rect x="40" y="29" width="3" height="6" rx="1" fill="url(#lg)"/>
+<rect x="25" y="29" width="7" height="6" rx="1" fill="url(#lg)"/>
+</svg>NodeStations</div></div></body></html>

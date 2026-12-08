@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: 'Outfit', 'Segoe UI', sans-serif; color: #f1f5f9; background: transparent; }
+.solid { background:
+    radial-gradient(900px 600px at 15% 20%, rgba(34,211,238,.16), transparent 70%),
+    radial-gradient(1000px 700px at 90% 90%, rgba(59,130,246,.20), transparent 70%),
+    #060a14; }
+.solid::before { content: ""; position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(148,163,184,.06) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(148,163,184,.06) 1px, transparent 1px);
+    background-size: 64px 64px; }
+.frame { position: relative; width: 1920px; height: 1080px; }
+.grad { background: linear-gradient(90deg, #22d3ee, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.muted { color: #94a3b8; }
+.eyebrow { font-size: 26px; letter-spacing: .32em; text-transform: uppercase; font-weight: 600; color: #67e8f9; }
+.panel { background: rgba(6,10,20,.82); border: 1px solid rgba(103,232,249,.28); border-radius: 28px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.45); backdrop-filter: blur(6px); }
+.bar-accent { width: 120px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #22d3ee, #3b82f6); }
+
+    .box { position: absolute; left: 70px; right: 70px; bottom: 60px; padding: 36px 48px 64px; }
+    .top { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 22px; }
+    h2 { font-size: 44px; font-weight: 700; }
+    .legend { display: flex; gap: 28px; font-size: 22px; color: #94a3b8; align-items: center; }
+    .sw { display: inline-block; width: 26px; height: 14px; border-radius: 4px; vertical-align: middle; margin-right: 8px; }
+    .grid { display: grid; grid-template-columns: 600px 1080px; align-items: center; }
+    .lab { font-size: 25px; height: 46px; line-height: 46px; white-space: nowrap; }
+    .track { position: relative; height: 46px; }
+    .bar { position: absolute; top: 11px; height: 24px; border-radius: 12px; background: rgba(59,130,246,.28); border: 1px solid rgba(96,165,250,.55); overflow: hidden; }
+    .fill { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, #22d3ee, #3b82f6); }
+    .months { position: relative; height: 36px; }
+    .mo { position: absolute; top: 0; font-size: 22px; color: #94a3b8; text-align: center; border-left: 1px solid rgba(148,163,184,.25); }
+    .chart { position: relative; }
+    .vline { position: absolute; top: 36px; bottom: 0; width: 1px; background: rgba(148,163,184,.14); }
+    .today { position: absolute; top: 30px; bottom: -6px; width: 3px; background: #fbbf24; border-radius: 2px; }
+    .today span { position: absolute; bottom: -34px; left: 50%; transform: translateX(-50%); font-size: 20px; color: #fbbf24; white-space: nowrap; font-weight: 600; }
+    .ms { position: absolute; width: 26px; height: 26px; transform: translate(-50%, 0) rotate(45deg); background: #fbbf24; }
+    .msl { font-size: 24px; color: #fbbf24; font-weight: 600; padding-left: 24px; white-space: nowrap; }
+    </style></head>
+<body><div class="frame"><div class="box panel">
+      <div class="top"><div><div class="eyebrow">Schedule</div><h2>Prototype schedule, September 2026 to May 2027</h2></div>
+        <div class="legend"><span><i class="sw" style="background:linear-gradient(90deg,#22d3ee,#3b82f6)"></i>Done</span>
+        <span><i class="sw" style="background:rgba(59,130,246,.28);border:1px solid rgba(96,165,250,.55)"></i>Planned</span>
+        <span><i class="sw" style="background:#fbbf24;width:14px"></i>Today and delivery</span></div></div>
+      <div class="grid">
+        <div><div style="height:36px"></div><div class="lab">Requirements and feasibility</div><div class="lab">Architecture and subsystem design</div><div class="lab">Design review and funding search</div><div class="lab">Firmware and manual flight tests</div><div class="lab">Hardware ordering and assembly</div><div class="lab">Sensor, bench, and software integration</div><div class="lab">Controlled environment tests</div><div class="lab">Field tests</div><div class="lab">Edge case tests and refinement</div><div class="lab msl" style="padding-left:0">Proof of concept delivery, May 7</div></div>
+        <div class="chart"><div class="months"><div class="mo" style="left:0px;width:119px">Sep</div><div class="mo" style="left:119px;width:123px">Oct</div><div class="mo" style="left:242px;width:119px">Nov</div><div class="mo" style="left:361px;width:123px">Dec</div><div class="mo" style="left:484px;width:124px">Jan</div><div class="mo" style="left:608px;width:111px">Feb</div><div class="mo" style="left:719px;width:123px">Mar</div><div class="mo" style="left:842px;width:119px">Apr</div><div class="mo" style="left:961px;width:123px">May</div></div><div class="vline" style="left:0px"></div><div class="vline" style="left:119px"></div><div class="vline" style="left:242px"></div><div class="vline" style="left:361px"></div><div class="vline" style="left:484px"></div><div class="vline" style="left:608px"></div><div class="vline" style="left:719px"></div><div class="vline" style="left:842px"></div><div class="vline" style="left:961px"></div>
+          <div class="today" style="left:393px"><span>Today, PDR</span></div>
+          <div class="track"><div class="bar" style="left:8px;width:222px"><div class="fill" style="width:100%"></div></div></div><div class="track"><div class="bar" style="left:127px;width:290px"><div class="fill" style="width:60%"></div></div></div><div class="track"><div class="bar" style="left:119px;width:318px"><div class="fill" style="width:50%"></div></div></div><div class="track"><div class="bar" style="left:222px;width:84px"><div class="fill" style="width:25%"></div></div></div><div class="track"><div class="bar" style="left:183px;width:524px"><div class="fill" style="width:5%"></div></div></div><div class="track"><div class="bar" style="left:361px;width:413px"><div class="fill" style="width:0%"></div></div></div><div class="track"><div class="bar" style="left:361px;width:469px"><div class="fill" style="width:0%"></div></div></div><div class="track"><div class="bar" style="left:361px;width:544px"><div class="fill" style="width:0%"></div></div></div><div class="track"><div class="bar" style="left:361px;width:624px"><div class="fill" style="width:0%"></div></div></div>
+          <div class="track"><div class="ms" style="left:985px;top:10px"></div></div></div>
+      </div></div></div></body></html>
