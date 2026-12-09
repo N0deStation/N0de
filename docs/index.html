@@ -191,6 +191,9 @@
     display: grid; place-items: center; text-align: center; padding: 20px;
   }
   .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .video.player { padding: 0; background: #000; }
+  .video.player video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
+  .video-note { margin-top: 12px; color: var(--muted); font-size: .875rem; }
   .video .play { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 12px; border: 2px solid var(--line); color: var(--muted); }
   .video .play svg { width: 26px; height: 26px; }
   .gallery { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); margin-top: 18px; }
@@ -1408,6 +1411,7 @@
       <ul class="menu menu-horizontal menu-sm">
         <li><a href="#problem">Mission</a></li>
         <li><a href="#solution">Solution</a></li>
+        <li><a href="#pdr">Design review</a></li>
         <li data-todo><a href="#demo">Demo</a></li>
         <li data-todo><a href="#how">How it works</a></li>
         <li data-todo><a href="#results">Results</a></li>
@@ -1448,6 +1452,10 @@
         <a class="btn btn-outline" id="heroReport" href="assets/report.pdf">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
           Final report
+        </a>
+        <a class="btn btn-outline" href="#pdr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3z"/></svg>
+          Design review video
         </a>
         <a class="btn btn-outline" id="heroVideo" href="#demo">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg>
@@ -1712,6 +1720,22 @@
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- PRELIMINARY DESIGN REVIEW VIDEO -->
+  <section id="pdr">
+    <div class="wrap">
+      <p class="eyebrow">Preliminary design review</p>
+      <h2>Our plan in three minutes</h2>
+      <p class="lead">A drone carries blood from a shore hospital to an aircraft carrier 2,433 km offshore, swapping batteries at NodeStations along the way. The video covers our scope, detailed design, schedule, and cost.</p>
+      <div class="video player">
+        <video controls preload="metadata" playsinline poster="assets/video/nodestations-pdr-poster.jpg">
+          <source src="assets/video/nodestations-pdr.mp4" type="video/mp4">
+          Your browser can't play this video. <a href="assets/video/nodestations-pdr.mp4">Download the MP4</a>.
+        </video>
+      </div>
+      <p class="video-note">CPE 423/424 Senior Design, Fall 2026. Visuals created with Claude AI. Not affiliated with or endorsed by the U.S. Navy or DJI.</p>
     </div>
   </section>
 
